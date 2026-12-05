@@ -1,0 +1,13 @@
+{
+  "versionName": "1.9.111",
+  "versionCode": 147,
+  "file": "agent-union-mobile-1.9.111.apk",
+  "sha256": "5C6715305BE1CD92C378A8B62D9788163A1B79B5B072C6ABEA3A5AE2B51BC6C4",
+  "size": 5178279,
+  "notes": "1. 修复：扫码/手输地址后不再被「局域网优先」顶掉，尊重用户指定的公网域名\n2. 修复：已连接时点状态栏可更换地址/回到连接页\n3. 修复：外网地址为 null 时报 Unable to resolve host",
+  "publishedAt": 1796432046091,
+  "apkUrl": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.111.apk",
+  "minPluginVersion": "1.4.2",
+  "l2Verified": true,
+  "l2At": 1796432046091
+}

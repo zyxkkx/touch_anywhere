@@ -1,0 +1,1173 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": 1796432112916,
+  "repository": {
+    "base": "https://git.mainvector.cn",
+    "repo": "unionadmin/touch-anywhere-dist",
+    "branch": "main"
+  },
+  "latest": "1.9.111",
+  "publicIndexUrl": "https://union-local.mainvector.cn/api/releases",
+  "marketplace": {
+    "name": "agent-union",
+    "version": "1.0.30",
+    "file": "agent-union-marketplace.zip",
+    "path": "dist-plugins/agent-union-marketplace.zip",
+    "sha256": "776F3F5206818DE1281EFC261C0BD45268A73B26953D4C21ADEEE56D1226AAA3",
+    "size": 498250,
+    "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-marketplace.zip",
+    "downloadUrl": "https://union-local.mainvector.cn/api/download/agent-union-marketplace.zip",
+    "plugins": [
+      {
+        "id": "agent-union-bridge",
+        "version": "1.4.3"
+      },
+      {
+        "id": "agent-union-dsh",
+        "version": "1.0.7"
+      }
+    ],
+    "installHint": "WorkBuddy 插件页「+ 添加市场」粘贴 url → 安装 agent-union-bridge → 查看插件内 INSTALL.md 或运行 /bridge-apk 获取手机 APK 与部署教程"
+  },
+  "pluginArchive": [
+    {
+      "file": "agent-union-bridge-1.3.0.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.0.zip",
+      "sha256": "CC44484D8F70589C6442A265DAF2CCB3BB06C5F5C77345F4EDE6A6D302E1EC2B",
+      "size": 285855,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.0.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.1.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.1.zip",
+      "sha256": "9D8499762150BF4490E9094CED98B685A6B87993F2C384296FCE9E1527A858BC",
+      "size": 295076,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.1.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.10.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.10.zip",
+      "sha256": "0C21097C00265BC7B8156E33EA8B31FCA4EB2625DD02890828AB340C16DC4F9A",
+      "size": 318876,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.10.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.11.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.11.zip",
+      "sha256": "54B61A552FD491C669B2DC406FC4BD1EF1CFF624F139BF3D7BA9DEB25F82D72E",
+      "size": 319666,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.11.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.12.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.12.zip",
+      "sha256": "44C5C6D991586487DE6FCCE56CBE3DD81FFDCEA567938A43D9C18DC15EAF0FCD",
+      "size": 322642,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.12.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.13.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.13.zip",
+      "sha256": "ACBAFCA1038B0B0F335CA9CEBC18C5D85A116ABBB1F481446CD9431745AA47DF",
+      "size": 322406,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.13.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.14.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.14.zip",
+      "sha256": "1F525FD5059FAAB2E4AE2D6E7204C465FA59D96FF5E62844EC74D3BC79F976CC",
+      "size": 322731,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.14.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.15.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.15.zip",
+      "sha256": "A0A2C852763B19690986E0A948DDC7DF04F8A7D6151A3285FCC1FDB424F66297",
+      "size": 322834,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.15.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.16.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.16.zip",
+      "sha256": "1EAF7C675D59B4BF6CB3C4E236542BE312AE62AE3265ACD87AC2619F1DF99EA6",
+      "size": 322840,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.16.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.17.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.17.zip",
+      "sha256": "05F0642332FD4D40D908A203CEBC3FD9F2886464B11B815251B4822442033BC7",
+      "size": 328972,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.17.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.18.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.18.zip",
+      "sha256": "32B1DD9234B55FD982194C5FD9F558838DE7191042E5E23CDC4CB62B901780BF",
+      "size": 347873,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.18.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.19.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.19.zip",
+      "sha256": "EC9BF8CAA939B8C4A5EFFC4B6B06D3DAFEA852B65E4D437BFA823BC50D24E727",
+      "size": 356286,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.19.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.2.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.2.zip",
+      "sha256": "C47F0981FDF940E4C44AD55D7E22C641A6B72477CCAFF2F1E45ADCF80A17FBC0",
+      "size": 297172,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.2.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.20.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.20.zip",
+      "sha256": "B9DC7C9A599C3BB3245DB05658494457490AF4A3028F6D512B1F5BFA9D070A65",
+      "size": 358888,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.20.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.21.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.21.zip",
+      "sha256": "0225C95E8D08537748BAFAF2E036DCD075ED973E1C6B83ABA9414A2C3B258825",
+      "size": 361628,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.21.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.22.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.22.zip",
+      "sha256": "062621C75F04FB4CDA9478CA106F354878159363430040BC5FF6B05FD04013B2",
+      "size": 362118,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.22.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.23.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.23.zip",
+      "sha256": "499900B3F559F0913A94CEEAD7A4DC891008B0E35A3A3A5927312AE104CEFB99",
+      "size": 362449,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.23.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.24.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.24.zip",
+      "sha256": "FD2119792375CFC69E41D9AE1A343E2F6CDAA13CD15ECECC21856FC28297164A",
+      "size": 364100,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.24.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.25.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.25.zip",
+      "sha256": "D8C40FB26F8152969B62B9545CE767F5631129F4F74F4F2706ACC89F01C5907B",
+      "size": 365772,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.25.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.26.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.26.zip",
+      "sha256": "F509CC40BA1F85898DE2D3E452FE87F9B5034B8C28CEF91EDCF732CBACD24F9B",
+      "size": 368730,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.26.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.27.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.27.zip",
+      "sha256": "5BFBF3FCEA8EB2DB201A34BE91C6ED9705090E351834E0C87D5E9EE2DBEEAFA3",
+      "size": 369484,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.27.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.28.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.28.zip",
+      "sha256": "E22D4C79AB6C2A0E645614F89DDE1DC471DD40FEB6ED1B193C0C21B0828E2227",
+      "size": 370560,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.28.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.29.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.29.zip",
+      "sha256": "468927ADD99C9B860FF4C88D41A24B8570019223C66EC91F6C0BA6BF1B17F309",
+      "size": 338809,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.29.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.3.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.3.zip",
+      "sha256": "392BB60439C681A1561E9005C693D2D4ACE5E68507EBCE8EDDA83CD20C6A9616",
+      "size": 301387,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.3.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.30.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.30.zip",
+      "sha256": "99E31792D6833FDA8800D3252E10775C43E1827F856328F305996BC60C8990F1",
+      "size": 339334,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.30.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.31.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.31.zip",
+      "sha256": "A05C7128C4604C3B778501E7A4BD81A7FB156482931862295F361270D1397B2C",
+      "size": 340732,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.31.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.32.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.32.zip",
+      "sha256": "37D7E0DC691EF0130866760E24DBE056EF2D7351B2C1EA298CACABBF63294F4B",
+      "size": 346047,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.32.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.33.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.33.zip",
+      "sha256": "F7F9789CF248B2E5B1C9B6B01D92EB1C8052281FF9E656D30E3B75C81C177287",
+      "size": 348620,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.33.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.34.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.34.zip",
+      "sha256": "9EC6A4F37A913939E719B4E8A3D8156E4968F973E9511BF1E390CAF84990F341",
+      "size": 352457,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.34.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.35.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.35.zip",
+      "sha256": "FBD64F8D1AC4088E33B3EB70D306D9F576229C64805A0D800F68ED5F5E8E32D8",
+      "size": 355862,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.35.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.36.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.36.zip",
+      "sha256": "4FC14B453FAD1D41AEF2587ACCAD84F823008F56B5E13D02D6ADE53306715ABB",
+      "size": 358877,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.36.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.37.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.37.zip",
+      "sha256": "A4BFFF167F36B57BE833AB26BBA653B50214CC14226D3B50182F998CAF6FDFCE",
+      "size": 358938,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.37.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.38.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.38.zip",
+      "sha256": "363781849E4F31E31FA5559896D9648543A727C5EDFC7ACEB8C25AC0911821EB",
+      "size": 359059,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.38.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.39.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.39.zip",
+      "sha256": "AFBA29446C2DD2CAE691F268A73DC48B09C2BF95B5CD1DB252DB785DC6C2FF72",
+      "size": 359697,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.39.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.4.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.4.zip",
+      "sha256": "1232CA816E4474B0E161BC085818DAB2E65E06543AE3A85E654D831D1CB761B8",
+      "size": 304055,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.4.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.40.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.40.zip",
+      "sha256": "8F42FDC6A52E085648868B7C8395913DDB1C585F7A31EC69653E82E09EB5F8D5",
+      "size": 360488,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.40.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.41.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.41.zip",
+      "sha256": "D69F6AFB7FB44D0A9F00003A59A1A4CE1CBF09761BE0ADC45D7AAF6FF4375677",
+      "size": 366194,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.41.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.42.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.42.zip",
+      "sha256": "EFD092E2FB16B0C12CCF72B3671DA36BD34058CC3CFFA312F2173C08819778D4",
+      "size": 369924,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.42.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.43.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.43.zip",
+      "sha256": "5EE90E4C9A9A054C5047423ECEDA01E1B4371D9EC01192D18B17F4396F2EF884",
+      "size": 384269,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.43.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.5.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.5.zip",
+      "sha256": "AA91F45ECAF213CA0D358F5D2693AEFD266A3DED295948157F69DD7A391BD69A",
+      "size": 305317,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.5.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.6.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.6.zip",
+      "sha256": "2D064ACF679C0463EF29EE30458EF85943AB032A48E5666AF566ACEE0D7094E8",
+      "size": 307299,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.6.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.7.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.7.zip",
+      "sha256": "2409E2B2CAEAE06F83F9CA3233FFAB9CCE51FEB5E547AF3375A15F41FA5BB41F",
+      "size": 314105,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.7.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.8.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.8.zip",
+      "sha256": "912593703C4FE08CB78EED60B738442392F4C95DEA0F066CF6BF94A573D75ADE",
+      "size": 316126,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.8.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.3.9.zip",
+      "path": "dist-plugins/agent-union-bridge-1.3.9.zip",
+      "sha256": "9FC7D599ECEA5FF74B69A70B478113D733A8AE62FC58A5DBB3851D2F33F311FD",
+      "size": 317957,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.3.9.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.4.0.zip",
+      "path": "dist-plugins/agent-union-bridge-1.4.0.zip",
+      "sha256": "8F5C6E04D37A467DFC8593EAF9766B674872F19A08195FF5159F670AE6AEF1E5",
+      "size": 420550,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.0.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.4.1.zip",
+      "path": "dist-plugins/agent-union-bridge-1.4.1.zip",
+      "sha256": "6D9067316007F64242732473467F49AEB3FCCF4DABDD1A654EFFC7AF6BD7436D",
+      "size": 420782,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.1.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.4.2.zip",
+      "path": "dist-plugins/agent-union-bridge-1.4.2.zip",
+      "sha256": "5852B5167CFDDDD5FD37B5D02B98DD7252450BA9D8ECA684C17089EBA9C1B0F5",
+      "size": 423335,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.2.zip"
+    },
+    {
+      "file": "agent-union-bridge-1.4.3.zip",
+      "path": "dist-plugins/agent-union-bridge-1.4.3.zip",
+      "sha256": "5E07224466DD40DD0D699ACD83901E1C35B1C3835BBF454BF3F11579B3533F66",
+      "size": 428127,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.3.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.0.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.0.zip",
+      "sha256": "C90BFA996A6D4F5F5D266921A8ECFBBB975F5AF3287F26ACAA70368E813980BF",
+      "size": 59861,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.0.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.1.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.1.zip",
+      "sha256": "91E068E2E1F4F7D34547C79CF21EAE2088E2079AA53CE5960A743B6BCE8FABFD",
+      "size": 59861,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.1.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.2.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.2.zip",
+      "sha256": "BDF1DDF8C517CD446E560C02F29D41A2622726AD5CFDF6B76F89B15839E01ED6",
+      "size": 61121,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.2.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.3.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.3.zip",
+      "sha256": "EB1F6928372471A0D0E66DDD3723AE64C9C7118582702D5D9550BD40B66F7CB2",
+      "size": 61463,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.3.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.4.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.4.zip",
+      "sha256": "6DD8F7A5D0A539E1E86B87AA4B00BF9D20CE9619CA44A4829EB6FEE9B19A9CFE",
+      "size": 61938,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.4.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.5.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.5.zip",
+      "sha256": "4FA242B575353DC02E9C688965D752A0AEC670D9ADE90A1513678E23B3BCEACF",
+      "size": 62258,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.5.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.6.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.6.zip",
+      "sha256": "15A0CCCCA9C79EB8177D2C531722AAFD2E4CDC4E45F21596E49C8328B0D50819",
+      "size": 66394,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.6.zip"
+    },
+    {
+      "file": "agent-union-dsh-1.0.7.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.7.zip",
+      "sha256": "DF34CC0B2673AB63507947B46FA5E0D9791B10B87436933DEE54D710F2D5233D",
+      "size": 66672,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.7.zip"
+    }
+  ],
+  "plugins": [
+    {
+      "kind": "plugin",
+      "id": "agent-union-bridge",
+      "version": "1.4.3",
+      "file": "agent-union-bridge-1.4.3.zip",
+      "path": "dist-plugins/agent-union-bridge-1.4.3.zip",
+      "sha256": "5E07224466DD40DD0D699ACD83901E1C35B1C3835BBF454BF3F11579B3533F66",
+      "size": 428127,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.3.zip"
+    },
+    {
+      "kind": "plugin",
+      "id": "agent-union-dsh",
+      "version": "1.0.7",
+      "file": "agent-union-dsh-1.0.7.zip",
+      "path": "dist-plugins/agent-union-dsh-1.0.7.zip",
+      "sha256": "DF34CC0B2673AB63507947B46FA5E0D9791B10B87436933DEE54D710F2D5233D",
+      "size": 66672,
+      "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.7.zip"
+    }
+  ],
+  "releases": [
+    {
+      "version": "1.9.72",
+      "versionCode": 108,
+      "publishedAt": 1796016012092.6084,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.72",
+          "versionCode": 108,
+          "file": "agent-union-mobile-1.9.72.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.72.apk",
+          "sha256": "E0A7BFC51412080F011E3EC16B6C9638F849F39C1E917DA9B9E505E8C6147BF5",
+          "size": 4147281,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.72.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.73",
+      "versionCode": 109,
+      "publishedAt": 1796020771098.1584,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.73",
+          "versionCode": 109,
+          "file": "agent-union-mobile-1.9.73.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.73.apk",
+          "sha256": "3BB155AE82EFF3CE96364D0FF313B51AEEBAB64138B978D34162727220C80610",
+          "size": 4147365,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.73.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.74",
+      "versionCode": 110,
+      "publishedAt": 1796021302213.884,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.74",
+          "versionCode": 110,
+          "file": "agent-union-mobile-1.9.74.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.74.apk",
+          "sha256": "F4AA40A89E68E85A248385D823B85762E5492BC2A61A5589651161617C6063D1",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.74.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.75",
+      "versionCode": 111,
+      "publishedAt": 1796023206646.106,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.75",
+          "versionCode": 111,
+          "file": "agent-union-mobile-1.9.75.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.75.apk",
+          "sha256": "AD182EFB6DC4CAD7610350B2E3DAB2AB14518536DD8568C8461CC87EA29398F8",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.75.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.76",
+      "versionCode": 112,
+      "publishedAt": 1796027043872.1099,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.76",
+          "versionCode": 112,
+          "file": "agent-union-mobile-1.9.76.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.76.apk",
+          "sha256": "515E857003542E8AB82AD308739102C2C45798FA274C38B08D31DD613B7460B6",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.76.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.77",
+      "versionCode": 113,
+      "publishedAt": 1796036539781.944,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.77",
+          "versionCode": 113,
+          "file": "agent-union-mobile-1.9.77.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.77.apk",
+          "sha256": "3FE1A2206FC233313039A8D6B59D8795B3B1709A1A107ECB5430EF6102D8B028",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.77.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.78",
+      "versionCode": 114,
+      "publishedAt": 1796042851654.5027,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.78",
+          "versionCode": 114,
+          "file": "agent-union-mobile-1.9.78.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.78.apk",
+          "sha256": "AEFBCAAF19DCA3F0525AC389E304E24B736A2835466A5C10CE47AFCDDEF3464B",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.78.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.79",
+      "versionCode": 115,
+      "publishedAt": 1796085793281.9583,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.79",
+          "versionCode": 115,
+          "file": "agent-union-mobile-1.9.79.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.79.apk",
+          "sha256": "3CB0B7AE98F93943D3279DC11FA0F38264B0DE1B1A13D94A45A4D480E11A3BA7",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.79.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.80",
+      "versionCode": 116,
+      "publishedAt": 1796090638461.817,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.80",
+          "versionCode": 116,
+          "file": "agent-union-mobile-1.9.80.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.80.apk",
+          "sha256": "1F9D82EC6C76160AB4943A2570BE4E89AE5499715CA6D7E83C81F54F4C5CAE3F",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.80.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.81",
+      "versionCode": 117,
+      "publishedAt": 1796092567743.478,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.81",
+          "versionCode": 117,
+          "file": "agent-union-mobile-1.9.81.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.81.apk",
+          "sha256": "FC3488BB9C7240C3B9BFF128166DB0253FF2D626AD276F2787D55D25F7ECFD9A",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.81.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.82",
+      "versionCode": 118,
+      "publishedAt": 1796093868648.5986,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.82",
+          "versionCode": 118,
+          "file": "agent-union-mobile-1.9.82.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.82.apk",
+          "sha256": "CC9D3748ECB276F98A5B8E1A1C6ACEEA263E9144A260A33701976209AA467677",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.82.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.83",
+      "versionCode": 119,
+      "publishedAt": 1796100842081.7349,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.83",
+          "versionCode": 119,
+          "file": "agent-union-mobile-1.9.83.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.83.apk",
+          "sha256": "6FB0EDCFBC0194BB76D53C830D4A772431B92D6295B580A8715F750290B61C6E",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.83.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.84",
+      "versionCode": 120,
+      "publishedAt": 1796108855725.4634,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.84",
+          "versionCode": 120,
+          "file": "agent-union-mobile-1.9.84.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.84.apk",
+          "sha256": "47E43B204E1BD8118E2379584A9EC1B57D9488E971CCE521DC7066863919F8A2",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.84.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.85",
+      "versionCode": 121,
+      "publishedAt": 1796117254491.0322,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.85",
+          "versionCode": 121,
+          "file": "agent-union-mobile-1.9.85.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.85.apk",
+          "sha256": "21109E514719AE835254D6E1DD48A9DFEACC33CE66EF267F2AAF87EA73D004B9",
+          "size": 4147373,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.85.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.86",
+      "versionCode": 122,
+      "publishedAt": 1796172491895.0068,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.86",
+          "versionCode": 122,
+          "file": "agent-union-mobile-1.9.86.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.86.apk",
+          "sha256": "1BC76FF216F8FC16414D65E6D5A889782A6FEB7022B3626A9B0BCE76F2B78A8F",
+          "size": 4147381,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.86.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.87",
+      "versionCode": 123,
+      "publishedAt": 1796182587091.107,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.87",
+          "versionCode": 123,
+          "file": "agent-union-mobile-1.9.87.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.87.apk",
+          "sha256": "1DC49C389005C2FFF632F7CBC650A553D4EB29BCACAE70D12615628158E8DD87",
+          "size": 4147493,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.87.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.88",
+      "versionCode": 124,
+      "publishedAt": 1796183375928.4863,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.88",
+          "versionCode": 124,
+          "file": "agent-union-mobile-1.9.88.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.88.apk",
+          "sha256": "2EC46754222356C6454A9410FC37C8620097202D371DE3A500B92E10A40F2C0F",
+          "size": 4147393,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.88.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.89",
+      "versionCode": 125,
+      "publishedAt": 1796187897102.4646,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.89",
+          "versionCode": 125,
+          "file": "agent-union-mobile-1.9.89.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.89.apk",
+          "sha256": "3A829FF2307C81088E9A0D0920AB2A07F47DB71CBB51DC5A3A764C327C40C930",
+          "size": 4147313,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.89.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.90",
+      "versionCode": 126,
+      "publishedAt": 1796204353067.9353,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.90",
+          "versionCode": 126,
+          "file": "agent-union-mobile-1.9.90.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.90.apk",
+          "sha256": "20506F77451078BEB2BD225FF10CD04526E0AFDA8CE573E3DDE483EB49351050",
+          "size": 4147525,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.90.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.91",
+      "versionCode": 127,
+      "publishedAt": 1796205828122.9685,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.91",
+          "versionCode": 127,
+          "file": "agent-union-mobile-1.9.91.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.91.apk",
+          "sha256": "FA01C62FCB29DD3D375F537ED6A130E80C3D3CF32E6D484E1F69B4B9CB6A992E",
+          "size": 4147525,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.91.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.92",
+      "versionCode": 128,
+      "publishedAt": 1796209114056.8584,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.92",
+          "versionCode": 128,
+          "file": "agent-union-mobile-1.9.92.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.92.apk",
+          "sha256": "8A33C5F75A03BE946C368ADC9328FAA19E1DDF3DB0FECB11F7363BE12213BBCB",
+          "size": 4166121,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.92.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.93",
+      "versionCode": 129,
+      "publishedAt": 1796209523236.9192,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.93",
+          "versionCode": 129,
+          "file": "agent-union-mobile-1.9.93.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.93.apk",
+          "sha256": "5A5D2965525787AFC8424B99D52B147C0279CF57B1CE131A01A3F7F09E6E9485",
+          "size": 4166153,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.93.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.94",
+      "versionCode": 130,
+      "publishedAt": 1796210047029.528,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.94",
+          "versionCode": 130,
+          "file": "agent-union-mobile-1.9.94.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.94.apk",
+          "sha256": "1E284AF517641A24EC44DF02C76B303A302DD56F392D2C97DD2AF1B1171F7958",
+          "size": 4166149,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.94.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.95",
+      "versionCode": 131,
+      "publishedAt": 1796210644686.4126,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.95",
+          "versionCode": 131,
+          "file": "agent-union-mobile-1.9.95.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.95.apk",
+          "sha256": "0803EACA5AD82D4C134F5F80A44A15009DFB5BB665DC2B66D143F62A909FF9D9",
+          "size": 4166153,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.95.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.96",
+      "versionCode": 132,
+      "publishedAt": 1796215113163.9546,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.96",
+          "versionCode": 132,
+          "file": "agent-union-mobile-1.9.96.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.96.apk",
+          "sha256": "17C1CC8D75895510F726F742D44EAA84888BB1FA2D73777DE84DB2A19C1F1DCD",
+          "size": 4166153,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.96.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.97",
+      "versionCode": 133,
+      "publishedAt": 1796220271258.0237,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.97",
+          "versionCode": 133,
+          "file": "agent-union-mobile-1.9.97.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.97.apk",
+          "sha256": "3E888506EC1518D1C6B9FCEAC7488FE7E0360A65BBE1ABCFD0B5A60EE1556D23",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.97.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.98",
+      "versionCode": 134,
+      "publishedAt": 1796257471542.7559,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.98",
+          "versionCode": 134,
+          "file": "agent-union-mobile-1.9.98.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.98.apk",
+          "sha256": "A3D19C112CF24208FDA768062233C0789B54754CB7363A6D2F1F3D0356370ACF",
+          "size": 4165245,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.98.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.99",
+      "versionCode": 135,
+      "publishedAt": 1796260256790.6902,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.99",
+          "versionCode": 135,
+          "file": "agent-union-mobile-1.9.99.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.99.apk",
+          "sha256": "BEA34F837E06C25B98E455673E412DBC25D74947749A3653C83C1D6834853711",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.99.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.100",
+      "versionCode": 136,
+      "publishedAt": 1796270499629.383,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.100",
+          "versionCode": 136,
+          "file": "agent-union-mobile-1.9.100.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.100.apk",
+          "sha256": "C85C0F8247051A07D6668F0AE495510E6696D10C9F33F0D9A5AC84850698E055",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.100.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.101",
+      "versionCode": 137,
+      "publishedAt": 1796288345078.8188,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.101",
+          "versionCode": 137,
+          "file": "agent-union-mobile-1.9.101.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.101.apk",
+          "sha256": "BED92C26C8575D6E16310E0D3B3A50D7F7548BB202622720336309DF659B49F3",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.101.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.102",
+      "versionCode": 138,
+      "publishedAt": 1796306843798.2092,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.102",
+          "versionCode": 138,
+          "file": "agent-union-mobile-1.9.102.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.102.apk",
+          "sha256": "4C3AB788E7E97E5D5CCF938506E5DC0F40DC9B0FF91EB11B1BAF78E3266294F3",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.102.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.103",
+      "versionCode": 139,
+      "publishedAt": 1796369875104.97,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.103",
+          "versionCode": 139,
+          "file": "agent-union-mobile-1.9.103.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.103.apk",
+          "sha256": "A5275725105B73DA0E992DD918ECE879DFEE75FBE57EB3F4CFA8649C7F4FDE0D",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.103.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.104",
+      "versionCode": 140,
+      "publishedAt": 1796372493532.093,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.104",
+          "versionCode": 140,
+          "file": "agent-union-mobile-1.9.104.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.104.apk",
+          "sha256": "19F8483E38DACD795E4F62AF7DE9F2ED3188F9C58D85159505561B1D5C8ADE3A",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.104.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.105",
+      "versionCode": 141,
+      "publishedAt": 1796374085763.9905,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.105",
+          "versionCode": 141,
+          "file": "agent-union-mobile-1.9.105.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.105.apk",
+          "sha256": "5B8E5221416DA448A69E39674D89CF106D2251E137527A16673A0463E3462F40",
+          "size": 4165249,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.105.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.106",
+      "versionCode": 142,
+      "publishedAt": 1796378572077.0325,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.106",
+          "versionCode": 142,
+          "file": "agent-union-mobile-1.9.106.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.106.apk",
+          "sha256": "4DCEFD040BED6874E30C311FD0AE2F44F7C4CEA53E4CFF8AEE94AB6C88EEA079",
+          "size": 4181633,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.106.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.107",
+      "versionCode": 143,
+      "publishedAt": 1796390035207.433,
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.107",
+          "versionCode": 143,
+          "file": "agent-union-mobile-1.9.107.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.107.apk",
+          "sha256": "BC3DF7DC2A53F08B35B3380768E0F0713148564509E47AED95091FDAE3B5E055",
+          "size": 4181633,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.107.apk"
+        }
+      ]
+    },
+    {
+      "version": "1.9.108",
+      "versionCode": 144,
+      "publishedAt": 1796432046091,
+      "notes": "1. 修复：打开会话显示空白（缓存把空消息当成有效快照，且 updatedAt 不变导致一直命中空缓存）。\n2. 修复：离线快照把自带消息丢成空数组，不再批量制造空缓存。\n3. 新增：会话列表显示「运行中」标记，一眼看出哪个会话在跑。\n4. 新增：看板岗位表支持展开查看今日任务与进度，休眠岗位默认折叠。",
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.108",
+          "versionCode": 144,
+          "file": "agent-union-mobile-1.9.108.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.108.apk",
+          "sha256": "E3F3F3E405A525C0E744CCCF168B72FDE2BFA9AD75F783A44E09CA2B7997E597",
+          "size": 4182145,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-mobile/agent-union-mobile-1.9.108.apk"
+        },
+        {
+          "kind": "plugin",
+          "id": "agent-union-bridge",
+          "version": "1.4.3",
+          "file": "agent-union-bridge-1.4.3.zip",
+          "path": "dist-plugins/agent-union-bridge-1.4.3.zip",
+          "sha256": "5E07224466DD40DD0D699ACD83901E1C35B1C3835BBF454BF3F11579B3533F66",
+          "size": 428127,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-bridge-1.4.3.zip"
+        },
+        {
+          "kind": "plugin",
+          "id": "agent-union-dsh",
+          "version": "1.0.7",
+          "file": "agent-union-dsh-1.0.7.zip",
+          "path": "dist-plugins/agent-union-dsh-1.0.7.zip",
+          "sha256": "DF34CC0B2673AB63507947B46FA5E0D9791B10B87436933DEE54D710F2D5233D",
+          "size": 66672,
+          "url": "https://git.mainvector.cn/unionadmin/touch-anywhere-dist/raw/branch/main/dist-plugins/agent-union-dsh-1.0.7.zip"
+        }
+      ]
+    },
+    {
+      "version": "1.9.110",
+      "versionCode": 146,
+      "publishedAt": 1796427480000,
+      "notes": "（补登）产物已存在但此前未写入发布索引",
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.110",
+          "versionCode": 146,
+          "file": "agent-union-mobile-1.9.110.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.110.apk",
+          "sha256": "88B50E01098F2397A126CCC719FA5AC6128E363AF67312D7F93E68524C990391",
+          "size": 5178279
+        }
+      ]
+    },
+    {
+      "version": "1.9.111",
+      "versionCode": 147,
+      "publishedAt": 1796432046091,
+      "notes": "1. 修复：扫码/手输地址后不再被「局域网优先」顶掉，尊重用户指定的公网域名\n2. 修复：已连接时点状态栏可更换地址/回到连接页\n3. 修复：外网地址为 null 时报 Unable to resolve host",
+      "artifacts": [
+        {
+          "kind": "apk",
+          "id": "agent-union-mobile",
+          "version": "1.9.111",
+          "versionCode": 147,
+          "file": "agent-union-mobile-1.9.111.apk",
+          "path": "dist-mobile/agent-union-mobile-1.9.111.apk",
+          "sha256": "5C6715305BE1CD92C378A8B62D9788163A1B79B5B072C6ABEA3A5AE2B51BC6C4",
+          "size": 5178279
+        }
+      ]
+    }
+  ]
+}
